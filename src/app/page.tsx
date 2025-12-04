@@ -76,6 +76,7 @@ export default function Home() {
               <li>TypeScript </li>
               <li>React.JS</li>
               <li>Next.JS</li>
+              <li>OpenAI Agents SDK</li>
             </ul>
           </div>
         </div>
