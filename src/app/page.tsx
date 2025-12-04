@@ -72,10 +72,8 @@ export default function Home() {
             </div>
             <ul className="mt-6 list-disc ml-10">
               <li>HML & CSS</li>
-              <li>JavaScript</li>
-              <li>TypeScript </li>
-              <li>React.JS</li>
-              <li>Next.JS</li>
+              <li>JavaScript & TypeScript</li>
+              <li>React.JS & Next.JS</li>
               <li>OpenAI Agents SDK</li>
             </ul>
           </div>
