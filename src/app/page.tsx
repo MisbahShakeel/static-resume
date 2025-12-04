@@ -80,7 +80,7 @@ export default function Home() {
         </div>
        
         {/* right side */}
-        <div  className="flex flex-col gap-4 text-blue-950">
+        <div  className="flex flex-col gap-4 text-blue-950 ml-10">
             
         {/* Education */}
         <div>
